@@ -1,0 +1,106 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.infoTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--color-hacker-cyan);
+  margin: 0;
+}
+
+.infoText {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-phosphor-green);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.importLabel {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.importButton {
+  display: inline-block;
+  padding: var(--space-md) var(--space-xl);
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  font-weight: 500;
+  border: var(--border-width-thick) solid var(--color-amber-orange);
+  background: transparent;
+  color: var(--color-amber-orange);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.importButton:hover {
+  background: var(--color-amber-orange);
+  color: var(--color-obsidian);
+  box-shadow: 0 0 15px var(--color-amber-orange);
+}
+
+.fileInput {
+  display: none;
+}
+
+.error {
+  padding: var(--space-md);
+  background: rgba(255, 0, 51, 0.1);
+  border: var(--border-width) solid var(--color-alert-red);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-alert-red);
+  border-radius: var(--border-radius-md);
+}
+
+.relationships {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.sectionTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--color-hacker-cyan);
+  margin: 0;
+  margin-bottom: var(--space-sm);
+}
+
+.empty {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-charcoal);
+  text-align: center;
+  padding: var(--space-xl);
+  font-style: italic;
+}
+
+@media (max-width: 640px) {
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions button,
+  .importLabel {
+    width: 100%;
+  }
+}

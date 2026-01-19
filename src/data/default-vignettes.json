@@ -1,0 +1,82 @@
+[
+  {
+    "id": "A",
+    "title": "Le Mathématicien Froid",
+    "test": "Test de Gettier (Épistémologie)",
+    "situation": "Marc est un mathématicien brillant. Il résout une équation complexe en utilisant une méthode qu'il croit infaillible. Par pure coïncidence, cette méthode contenait une erreur qui s'est annulée avec une autre erreur dans ses calculs. Le résultat final est correct.",
+    "question": "Marc possède-t-il vraiment une connaissance mathématique ?",
+    "options": [
+      {
+        "id": "1",
+        "label": "Non",
+        "text": "Non, car sa méthode était défectueuse. La connaissance requiert une justification valide, pas juste un résultat correct par chance."
+      },
+      {
+        "id": "2",
+        "label": "Oui",
+        "text": "Oui, car le résultat est objectivement correct. Ce qui compte c'est la vérité du résultat, pas le processus mental."
+      }
+    ],
+    "variableIsolee": "Source de la connaissance"
+  },
+  {
+    "id": "B",
+    "title": "L'Artiste Manipulé",
+    "test": "Expérience de pensée sur le libre arbitre",
+    "situation": "Sophie est une artiste. Un neuroscientifique a secrètement stimulé certaines zones de son cerveau, influençant subtilement ses choix esthétiques. Elle peint un tableau qu'elle trouve magnifique et profondément personnel.",
+    "question": "Sophie est-elle vraiment libre dans sa création artistique ?",
+    "options": [
+      {
+        "id": "1",
+        "label": "Non",
+        "text": "Non, car ses choix sont causalement déterminés par une intervention externe. Le libre arbitre requiert l'absence de manipulation."
+      },
+      {
+        "id": "2",
+        "label": "Oui",
+        "text": "Oui, tant qu'elle agit selon ses désirs et valeurs internes. Peu importe la source causale de ces désirs."
+      }
+    ],
+    "variableIsolee": "Nature du libre arbitre"
+  },
+  {
+    "id": "C",
+    "title": "Le Donneur Égoïste",
+    "test": "Dilemme de l'éthique de la vertu vs conséquentialisme",
+    "situation": "Thomas fait un don de 10000€ à une association caritative. Il le fait uniquement pour améliorer sa réputation publique et se sentir supérieur aux autres. Grâce à ce don, 50 enfants sont vaccinés et sauvés.",
+    "question": "L'action de Thomas est-elle moralement bonne ?",
+    "options": [
+      {
+        "id": "1",
+        "label": "Non",
+        "text": "Non, car ses intentions sont égoïstes et viles. La moralité d'un acte dépend du caractère et des motivations de l'agent."
+      },
+      {
+        "id": "2",
+        "label": "Oui",
+        "text": "Oui, car les conséquences sont excellentes. Ce qui compte moralement, c'est le bien-être produit, pas les intentions."
+      }
+    ],
+    "variableIsolee": "Fondement de la moralité"
+  },
+  {
+    "id": "D",
+    "title": "La Chambre Chinoise",
+    "test": "Argument de Searle (Philosophie de l'esprit)",
+    "situation": "Un ordinateur passe le test de Turing en chinois. Il répond parfaitement à toutes les questions, indistinguable d'un humain. Mais il ne fait que suivre des règles syntaxiques complexes, sans comprendre le sens des symboles qu'il manipule.",
+    "question": "Cet ordinateur comprend-il vraiment le chinois ?",
+    "options": [
+      {
+        "id": "1",
+        "label": "Non",
+        "text": "Non, car la compréhension requiert une conscience sémantique. Manipuler des symboles n'est pas comprendre leur signification."
+      },
+      {
+        "id": "2",
+        "label": "Oui",
+        "text": "Oui, si le comportement est indiscernable d'une vraie compréhension. La conscience intérieure n'est pas nécessaire."
+      }
+    ],
+    "variableIsolee": "Nature de la conscience"
+  }
+]

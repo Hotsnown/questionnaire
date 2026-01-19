@@ -1,0 +1,134 @@
+.card {
+  transition: all var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--color-hacker-cyan);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.vignetteInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex: 1;
+}
+
+.vignetteId {
+  font-family: var(--font-mono);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-hacker-cyan);
+  min-width: 40px;
+}
+
+.vignetteTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  color: var(--color-phosphor-green);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.mappings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.optionMapping {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background: var(--color-obsidian);
+  border: var(--border-width) solid var(--color-charcoal);
+  border-radius: var(--border-radius-md);
+}
+
+.optionLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-amber-orange);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.optionNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-amber-orange);
+  color: var(--color-obsidian);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.positions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.empty {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-charcoal);
+  font-style: italic;
+}
+
+.positionBadge {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-xs) var(--space-sm);
+  background: rgba(0, 255, 0, 0.1);
+  border: var(--border-width) solid var(--color-phosphor-green);
+  border-radius: var(--border-radius-sm);
+}
+
+.badgeId {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-phosphor-green);
+}
+
+.badgeName {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  color: var(--color-phosphor-green);
+}
+
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header button {
+    width: 100%;
+  }
+
+  .positionBadge {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

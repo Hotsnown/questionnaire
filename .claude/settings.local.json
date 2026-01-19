@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:turntrout.com)",
+      "WebFetch(domain:gwern.net)",
+      "Bash(dir:*)",
+      "Skill(bmad:bmm:workflows:quick-spec)",
+      "Bash(git rev-parse:*)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(npm run preview:*)",
+      "Bash(taskkill:*)",
+      "Bash(git rm:*)",
+      "Bash(if [ -f \"nul\" ])",
+      "Bash(then rm \"nul\")",
+      "Bash(else echo \"nul file does not exist as a regular file\")",
+      "Bash(fi)"
+    ]
+  }
+}

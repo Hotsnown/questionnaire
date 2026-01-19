@@ -1,0 +1,11 @@
+.glitch {
+  display: inline-block;
+  transition: all var(--transition-normal) var(--transition-timing);
+}
+
+.low,
+.medium,
+.high,
+.continuous {
+  /* No special effects for the cleaner aesthetic */
+}

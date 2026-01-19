@@ -1,0 +1,115 @@
+# Workflow Status Template
+
+# This tracks progress through BMM methodology Analysis, Planning, and Solutioning phases.
+# Implementation phase is tracked separately in sprint-status.yaml
+
+# STATUS DEFINITIONS:
+# ==================
+# Initial Status (before completion):
+#   - required: Must be completed to progress
+#   - optional: Can be completed but not required
+#   - recommended: Strongly suggested but not required
+#   - conditional: Required only if certain conditions met (e.g., if_has_ui)
+#
+# Completion Status:
+#   - {file-path}: File created/found (e.g., "docs/product-brief.md")
+#   - skipped: Optional/conditional workflow that was skipped
+
+generated: "2026-01-18"
+project: "questionnaire"
+project_type: "greenfield"
+user_description: |
+  Questionnaire philosophique basé sur PhilSurvey - 4 vignettes narratives testant les intuitions
+  sur la raison pratique (Internalisme, Humeanisme, Causalité, Eudaimonia).
+  Output: Réseau dirigé de croyances montrant implications et détectant incohérences logiques.
+  POC initial sur débat raison pratique avec visualisation graphique interactive.
+field_type: "greenfield"
+selected_track: "method"
+method_name: "BMad Method"
+discovery_workflows:
+  brainstorm_requested: false
+  research_requested: false
+  product_brief_requested: true
+workflow_path: "_bmad/bmm/workflows/workflow-status/paths/method-greenfield.yaml"
+
+workflow_status:
+  # ===================================================================
+  # PHASE 1: ANALYSIS (Optional Discovery)
+  # ===================================================================
+  - phase: 1
+    name: "Analysis (Optional)"
+    workflows:
+      - id: "product-brief"
+        name: "Product Brief"
+        status: "_bmad-output/planning-artifacts/product-brief-questionnaire-2026-01-18.md"
+        agent: "analyst"
+        command: "/bmad:bmm:workflows:create-product-brief"
+        note: "Planification stratégique du produit - recommandé pour les projets greenfield"
+        completed: "2026-01-18"
+
+  # ===================================================================
+  # PHASE 2: PLANNING
+  # ===================================================================
+  - phase: 2
+    name: "Planning"
+    workflows:
+      - id: "prd"
+        name: "Product Requirements Document (PRD)"
+        status: "required"
+        agent: "pm"
+        command: "/bmad:bmm:workflows:prd"
+        note: "Document complet des exigences avec FRs et NFRs"
+
+      - id: "create-ux-design"
+        name: "UX Design"
+        status: "conditional"
+        agent: "ux-designer"
+        command: "/bmad:bmm:workflows:create-ux-design"
+        note: "Déterminé après PRD - conception de l'interface utilisateur"
+
+  # ===================================================================
+  # PHASE 3: SOLUTIONING
+  # ===================================================================
+  - phase: 3
+    name: "Solutioning"
+    workflows:
+      - id: "create-architecture"
+        name: "Architecture"
+        status: "required"
+        agent: "architect"
+        command: "/bmad:bmm:workflows:create-architecture"
+        note: "Conception complète du système pour projet greenfield"
+
+      - id: "create-epics-and-stories"
+        name: "Epics & Stories"
+        status: "required"
+        agent: "pm"
+        command: "/bmad:bmm:workflows:create-epics-and-stories"
+        note: "Décomposition du PRD en epics et stories implémentables avec contexte complet"
+
+      - id: "test-design"
+        name: "Test Design"
+        status: "optional"
+        agent: "tea"
+        command: "/bmad:bmm:workflows:testarch-test-design"
+        note: "Évaluation de la testabilité au niveau système avant gate check"
+
+      - id: "implementation-readiness"
+        name: "Implementation Readiness Check"
+        status: "required"
+        agent: "architect"
+        command: "/bmad:bmm:workflows:check-implementation-readiness"
+        note: "Validation finale: PRD + Architecture + Epics + UX (si applicable)"
+
+  # ===================================================================
+  # PHASE 4: IMPLEMENTATION
+  # ===================================================================
+  - phase: 4
+    name: "Implementation"
+    workflows:
+      - id: "sprint-planning"
+        name: "Sprint Planning"
+        status: "required"
+        agent: "sm"
+        command: "/bmad:bmm:workflows:sprint-planning"
+        note: "Crée le plan de sprint - travail ultérieur suivi dans sprint-status.yaml"

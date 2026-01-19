@@ -1,0 +1,68 @@
+[
+  {
+    "from": "N1",
+    "to": "N5",
+    "type": "support",
+    "strength": 0.7
+  },
+  {
+    "from": "N2",
+    "to": "N6",
+    "type": "support",
+    "strength": 0.8
+  },
+  {
+    "from": "N3",
+    "to": "N5",
+    "type": "support",
+    "strength": 0.6
+  },
+  {
+    "from": "N4",
+    "to": "N5",
+    "type": "support",
+    "strength": 0.5
+  },
+  {
+    "from": "N6",
+    "to": "N2",
+    "type": "support",
+    "strength": 0.9
+  },
+  {
+    "from": "N5",
+    "to": "N1",
+    "type": "attack",
+    "strength": 0.4
+  },
+  {
+    "from": "N3",
+    "to": "N2",
+    "type": "attack",
+    "strength": 1.0,
+    "name": "Humeanisme vs Externalisme",
+    "explanation": "Le humeanisme affirme que le libre arbitre est compatible avec le déterminisme causal (compatibilisme), tandis que l'externalisme en épistémologie soutient que la connaissance dépend de facteurs externes au sujet. Ces positions peuvent entrer en tension sur la question de l'autonomie épistémique.",
+    "reference": "Hume, D. (1748). Enquiry Concerning Human Understanding",
+    "sepUrl": "https://plato.stanford.edu/entries/compatibilism/"
+  },
+  {
+    "from": "N6",
+    "to": "N1",
+    "type": "attack",
+    "strength": 1.0,
+    "name": "Conséquentialisme vs Internalisme",
+    "explanation": "Le conséquentialisme évalue les actions par leurs résultats, tandis que l'internalisme épistémique exige un accès introspectif aux raisons de croire. Ces positions divergent sur l'importance des états mentaux internes versus les effets externes.",
+    "reference": "Mill, J. S. (1863). Utilitarianism",
+    "sepUrl": "https://plato.stanford.edu/entries/consequentialism/"
+  },
+  {
+    "from": "N2",
+    "to": "N4",
+    "type": "attack",
+    "strength": 1.0,
+    "name": "Fonctionnalisme vs Libertarianisme",
+    "explanation": "Le fonctionnalisme définit les états mentaux par leurs rôles causaux dans un système, ce qui suggère un déterminisme causal. Cela entre en conflit avec le libertarianisme qui affirme l'existence d'un libre arbitre incompatible avec le déterminisme.",
+    "reference": "Putnam, H. (1967). Psychological Predicates",
+    "sepUrl": "https://plato.stanford.edu/entries/functionalism/"
+  }
+]

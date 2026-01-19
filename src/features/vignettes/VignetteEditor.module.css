@@ -1,0 +1,197 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: var(--space-md);
+  border-bottom: var(--border-width) solid var(--color-slate);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  color: var(--color-hacker-cyan);
+  margin: 0;
+}
+
+.headerActions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-amber-orange);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.input {
+  padding: var(--space-md);
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  background: var(--color-anthracite);
+  border: var(--border-width) solid var(--color-slate);
+  color: var(--color-phosphor-green);
+  transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-hacker-cyan);
+}
+
+.textarea {
+  padding: var(--space-md);
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  background: var(--color-anthracite);
+  border: var(--border-width) solid var(--color-slate);
+  color: var(--color-phosphor-green);
+  resize: vertical;
+  transition: border-color var(--transition-fast);
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-hacker-cyan);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.optionCard {
+  background: var(--color-anthracite);
+}
+
+.optionTitle {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-hacker-cyan);
+  margin-bottom: var(--space-md);
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.previewTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-3xl);
+  color: var(--color-hacker-cyan);
+  margin: 0;
+}
+
+.previewTest {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-amber-orange);
+  opacity: 0.8;
+}
+
+.previewSituation {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  line-height: 1.8;
+  color: var(--color-phosphor-green);
+  padding: var(--space-md);
+  background: rgba(0, 255, 65, 0.05);
+  border-left: 2px solid var(--color-phosphor-green);
+}
+
+.previewQuestion {
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-hacker-cyan);
+  padding: var(--space-md);
+  border: var(--border-width) solid var(--color-hacker-cyan);
+  background: rgba(0, 255, 255, 0.05);
+}
+
+.previewOptions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.previewOption {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-phosphor-green);
+  padding: var(--space-md);
+  background: var(--color-anthracite);
+  border: var(--border-width) solid var(--color-slate);
+}
+
+.previewOption strong {
+  color: var(--color-hacker-cyan);
+}
+
+.errors {
+  padding: var(--space-md);
+  background: rgba(255, 0, 51, 0.1);
+  border: var(--border-width) solid var(--color-alert-red);
+}
+
+.errorsTitle {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-alert-red);
+  margin-bottom: var(--space-sm);
+}
+
+.error {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-alert-red);
+  margin-bottom: var(--space-xs);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: var(--border-width) solid var(--color-slate);
+}
+
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+}

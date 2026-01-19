@@ -1,0 +1,71 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  color: var(--color-alert-red);
+  margin: 0;
+}
+
+.noConflict {
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+.noConflict h3 {
+  color: var(--color-phosphor-green);
+  margin-bottom: var(--space-md);
+}
+
+.noConflict p {
+  color: var(--color-phosphor-green);
+  opacity: 0.8;
+}
+
+.conflict {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.conflictName {
+  font-family: var(--font-mono);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-alert-red);
+}
+
+.positions {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-hacker-cyan);
+}
+
+.explanation {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-phosphor-green);
+}
+
+.reference {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-amber-orange);
+  font-style: italic;
+}
+
+.link {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-hacker-cyan);
+  text-decoration: underline;
+}
+
+.link:hover {
+  color: var(--color-amber-orange);
+}

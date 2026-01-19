@@ -1,0 +1,18 @@
+.card {
+  padding: var(--space-xl);
+  background: var(--color-bg-secondary);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow);
+  transition: all var(--transition-normal) var(--transition-timing);
+}
+
+.default {
+  background: var(--color-bg-secondary);
+}
+
+.highlight {
+  background: var(--color-bg-elevated);
+  border-color: rgba(125, 211, 252, 0.2);
+  box-shadow: var(--shadow-lg);
+}

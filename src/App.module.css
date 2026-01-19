@@ -1,0 +1,114 @@
+.app {
+  min-height: 100vh;
+  padding: var(--space-3xl) 0;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+}
+
+.introContent {
+  max-width: 700px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.introTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-4xl);
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: var(--leading-tight);
+}
+
+.introSubtitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--color-accent-primary);
+  margin: 0;
+  font-style: italic;
+}
+
+.introDescription {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+.introWarning {
+  padding: var(--space-lg);
+  border: var(--border-width) solid rgba(251, 191, 36, 0.3);
+  border-radius: var(--border-radius);
+  background: rgba(251, 191, 36, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.introWarning p {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--color-accent-amber);
+  margin: 0;
+}
+
+.editorToggle {
+  position: fixed;
+  bottom: var(--space-xl);
+  right: var(--space-xl);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-hacker-cyan);
+  border: var(--border-width-thick) solid var(--color-hacker-cyan);
+  color: var(--color-obsidian);
+  font-size: var(--text-2xl);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 255, 255, 0.3);
+  transition: all var(--transition-fast);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.editorToggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 30px rgba(0, 255, 255, 0.5);
+  background: var(--color-phosphor-green);
+  border-color: var(--color-phosphor-green);
+}
+
+.editorToggle:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 640px) {
+  .introTitle {
+    font-size: var(--text-3xl);
+  }
+
+  .introSubtitle {
+    font-size: var(--text-lg);
+  }
+
+  .introDescription {
+    font-size: var(--text-sm);
+  }
+
+  .editorToggle {
+    bottom: var(--space-lg);
+    right: var(--space-lg);
+    width: 48px;
+    height: 48px;
+    font-size: var(--text-xl);
+  }
+}
